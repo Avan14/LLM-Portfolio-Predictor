@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "model": "gpt-4",
+      "status": "success",
+      "weights": [
+        { "ticker": "RELIANCE", "weight": 0.12 },
+        { "ticker": "TCS", "weight": 0.11 },
+        { "ticker": "HDFCBANK", "weight": 0.10 },
+        { "ticker": "ICICIBANK", "weight": 0.09 },
+        { "ticker": "INFY", "weight": 0.08 },
+        { "ticker": "HINDUNILVR", "weight": 0.08 },
+        { "ticker": "ITC", "weight": 0.07 },
+        { "ticker": "SBIN", "weight": 0.07 },
+        { "ticker": "BHARTIARTL", "weight": 0.06 },
+        { "ticker": "BAJFINANCE", "weight": 0.06 },
+        { "ticker": "LICI", "weight": 0.05 },
+        { "ticker": "LT", "weight": 0.05 },
+        { "ticker": "HCLTECH", "weight": 0.04 },
+        { "ticker": "AXISBANK", "weight": 0.02 }
+      ],
+      "timestamp": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "cached": false,
+  "cacheKey": "predict:12345"
+}
+
