@@ -26,7 +26,7 @@ export default function Home() {
   })
 
   // AI Controls state
-  const [selectedModels, setSelectedModels] = useState<Set<LLMModel>>(new Set(['gpt-4']))
+  const [selectedModels, setSelectedModels] = useState<Set<LLMModel>>(new Set(['gpt-4o']))
   const [selectedRisk, setSelectedRisk] = useState<RiskMode>('balanced')
   const [loading, setLoading] = useState(false)
   const [predictions, setPredictions] = useState<PredictionResponse | null>(null)

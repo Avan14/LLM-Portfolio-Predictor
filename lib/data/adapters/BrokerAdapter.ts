@@ -10,6 +10,9 @@ export class BrokerAdapter implements DataAdapter {
   private apiKey: string
   private baseUrl: string
 
+
+  // this or yaaho finance
+
   constructor(apiKey?: string, baseUrl?: string) {
     this.apiKey = apiKey || process.env.BROKER_API_KEY || ''
     this.baseUrl = baseUrl || 'https://api.broker.com'
